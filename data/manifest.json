@@ -1,0 +1,56 @@
+{
+  "name": "best-of-framer-data",
+  "description": "Open dataset of Framer templates, components, vectors and plugins tracked by Best of Framer.",
+  "source": "https://framer.elliotli.dev",
+  "repository": "https://github.com/mbelliot/best-of-framer-data",
+  "generated_at": "2026-12-25T16:46:49.059Z",
+  "rank_snapshot_date": "2026-12-25",
+  "price_snapshot_date": "2026-12-25",
+  "rank_history": {
+    "days": 31,
+    "start": "2026-11-25",
+    "end": "2026-12-25",
+    "rows": 323695
+  },
+  "counts": {
+    "items": 28186,
+    "items_by_type": {
+      "component": 13819,
+      "plugin": 1746,
+      "template": 11938,
+      "vector": 683
+    },
+    "templates": 11938,
+    "templates_ranked_latest": 10956,
+    "templates_previously_paid": 379,
+    "rank_history_rows": 323695,
+    "price_history_rows": 13261,
+    "price_snapshot_dates": 41
+  },
+  "files": [
+    {
+      "path": "data/items.csv",
+      "rows": 28186,
+      "bytes": 5048336,
+      "sha256": "23f60cbdc95a3199158ae594bdbe97ef7a82a4a98cf10712bcf7919e6e9be973"
+    },
+    {
+      "path": "data/templates.csv",
+      "rows": 11938,
+      "bytes": 1837050,
+      "sha256": "cc3b306708cdfea7b33f4f3229663e959ee0140673e7a5e5349abe999b63da0c"
+    },
+    {
+      "path": "data/template-rank-history.csv",
+      "rows": 323695,
+      "bytes": 8534240,
+      "sha256": "4b105f738a38307fee306ddb19c9946991ab1e5cf7bf9d58e30d7d38fbc25aa4"
+    },
+    {
+      "path": "data/template-price-history.csv",
+      "rows": 13261,
+      "bytes": 344577,
+      "sha256": "96cf3bdaec898547041ae607ae3a5c387e0a4b724248305845441ce3f04f34bb"
+    }
+  ]
+}

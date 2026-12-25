@@ -1,0 +1,17 @@
+{
+  "name": "best-of-framer-data",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Open dataset of Framer templates, components, rankings and price history tracked by Best of Framer.",
+  "type": "module",
+  "license": "CC-BY-4.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "export": "node scripts/export.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.23.0"
+  }
+}

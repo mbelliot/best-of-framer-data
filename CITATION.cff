@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Best of Framer — Framer template dataset"
+type: dataset
+authors:
+  - family-names: Li
+    given-names: Elliot
+version: "2026-12-25"
+date-released: "2026-12-25"
+license: CC-BY-4.0
+url: "https://framer.elliotli.dev"
+repository-code: "https://github.com/mbelliot/best-of-framer-data"
+keywords:
+  - framer
+  - framer templates
+  - website templates
+  - web design
+  - open data
+abstract: >-
+  Open dataset of 28,186 public Framer catalogue items (11,938 free templates,
+  13,819 components, 1,746 plugins and 683 vectors) tracked daily from the
+  Framer Marketplace by Best of Framer, with overall and category rankings,
+  a 31-day daily rank history and price-snapshot history. Snapshot 2026-12-25.
+  CC BY 4.0, attribution required.
