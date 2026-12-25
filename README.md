@@ -19,6 +19,7 @@ Price history: **2026-08-13 → 2026-12-25** (41 snapshot dates)
 | Templates with a past price above $0 | 379 |
 | Daily rank rows | 323,695 |
 | Price snapshot rows | 13,261 |
+| Mirrored Q&A (pages / questions) | 38 / 133 |
 
 Every template in `templates.csv` is free to remix on Framer. Paid templates
 are excluded from the site and from this dataset (see [Method](#method)).
@@ -61,6 +62,19 @@ are excluded from the site and from this dataset (see [Method](#method)).
   template that is free today is a "was $X, now free" record.
 - Dates and timestamps are UTC. `url` is the canonical page on
   `framer.elliotli.dev`.
+
+## Q&A mirror
+
+[`answers/`](answers/README.md) mirrors the visible question-and-answer sections
+from 38 static Best of Framer pages — the 30 niche guides plus eight Framer
+pages (statistics, pricing, free plan, annual billing, cancellation, Webflow,
+Wix and the free-templates hub): 133 questions in Markdown.
+
+- Extracted from each page's `FAQPage` JSON-LD on the live site; no database
+  access needed.
+- Each file names its canonical `framer.elliotli.dev` URL and mirror date.
+- Not mirrored: `/alternatives/<slug>` (100 pages of ranking-dependent Q&A).
+- Refresh with `npm run mirror:answers`.
 
 ## Method
 
@@ -132,12 +146,13 @@ DATABASE_URL=postgresql://user:pass@host:5432/db npm run export
 npm run export -- --days=31
 ```
 
-Planned cadence: monthly, after that day's snapshots.
+Planned cadence: monthly, after that day's snapshots. The Q&A mirror refreshes
+separately from the live pages with `npm run mirror:answers` (no DB needed).
 
 ## License and attribution
 
-Dataset and export script: [CC BY 4.0](LICENSE). You may use, share and adapt
-the data, including commercially, if you credit Best of Framer and link to
+Dataset, mirrored Q&A and scripts: [CC BY 4.0](LICENSE). You may use, share and
+adapt the data, including commercially, if you credit Best of Framer and link to
 https://framer.elliotli.dev. State if you changed the data.
 
 Example attribution: "Source: Best of Framer, Framer template dataset

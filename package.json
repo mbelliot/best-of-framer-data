@@ -9,7 +9,8 @@
     "node": ">=20"
   },
   "scripts": {
-    "export": "node scripts/export.mjs"
+    "export": "node scripts/export.mjs",
+    "mirror:answers": "node scripts/mirror-answers.mjs"
   },
   "dependencies": {
     "pg": "^8.23.0"
