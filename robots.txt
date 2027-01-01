@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mbelliot.github.io/best-of-framer-data/sitemap.xml
